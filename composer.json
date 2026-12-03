@@ -1,6 +1,7 @@
 {
     "require": {
         "vlucas/phpdotenv": "^5.8",
-        "monolog/monolog": "^3.13"
+        "monolog/monolog": "^3.13",
+        "google/apiclient": "^2.20"
     }
 }
